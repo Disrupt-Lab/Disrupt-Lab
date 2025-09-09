@@ -33,6 +33,7 @@ I thrive at the intersection of data analysis, visualization, and automation, he
 ✔️ Apply cross-industry experience to solve unique data challenges
 
 🌟 Quote That Drives Me
+
     “I am passionate about analyzing and telling stories with data—helping businesses and organizations make the best decisions, backed by evidence and powered by automation.”
 
 📫 Let’s Connect
