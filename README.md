@@ -14,7 +14,7 @@ I’m a Senior Data Analyst with over 6 years of experience turning complex data
 
     🌐 Technology & Digital Solutions
 
-I thrive at the intersection of data analysis, visualization, and automation, helping organizations harness the full power of their data to achieve growth, efficiency, and innovation.
+I thrive at the intersection of data analysis, visualisation, and automation, helping organisations harness the full power of their data to achieve growth, efficiency, and innovation.
 🛠️ Tools & Skills
 
     Data Analysis & Visualization: Excel | Power BI | Tableau | ThinkCell
@@ -23,7 +23,7 @@ I thrive at the intersection of data analysis, visualization, and automation, he
 
     Programming: Python (Pandas, NumPy, Matplotlib, Seaborn)
 
-    Process Automation & Reporting: Workflow optimization & dashboard automation
+    Process Automation & Reporting: Workflow optimisation & dashboard automation
 
 📊 What I Do
 
@@ -34,7 +34,7 @@ I thrive at the intersection of data analysis, visualization, and automation, he
 
 🌟 Quote That Drives Me
 
-    “I am passionate about analyzing and telling stories with data—helping businesses and organizations make the best decisions, backed by evidence and powered by automation.”
+    “I am passionate about analysing and telling stories with data—helping businesses and organisations make the best decisions, backed by evidence and powered by automation.”
 
 📫 Let’s Connect
 If you’re looking to leverage data for better business outcomes, feel free to connect with me:
