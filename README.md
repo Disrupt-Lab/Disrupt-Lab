@@ -1,11 +1,13 @@
 👋 Hi, I’m Tani, Ayoola Mobayo
-🎯 Senior Data Analyst | 6+ Years Experience
+🎯 Head Product and Business / Data Analyst | 10+ Years Experience
 
 🔗 (https://www.linkedin.com/in/ayoola-mobayo-8877944b/)
 💡 About Me
 
-I’m a Senior Data Analyst with over 6 years of experience turning complex data into actionable insights and visual stories that drive smarter business decisions. My expertise spans across multiple industries including:
+I’m a Head of Products and Senior Business and Data Analyst with over 10+ years of experience turning complex data into actionable insights and visual stories that drive smarter business decisions. My expertise spans across multiple industries, including:
 
+    🌐 Telecoms
+    
     🏥 Healthcare & Biotech
 
     💰 Finance & FinTech
@@ -17,12 +19,12 @@ I’m a Senior Data Analyst with over 6 years of experience turning complex data
 I thrive at the intersection of data analysis, visualisation, and automation, helping organisations harness the full power of their data to achieve growth, efficiency, and innovation.
 🛠️ Tools & Skills
 
+    Product Ideation & Discovery
+    Product Strategy & Leadership
+    Product Operations and Quality Assurance
     Data Analysis & Visualization: Excel | Power BI | Tableau | ThinkCell
-
     Database & Querying: SQL
-
     Programming: Python (Pandas, NumPy, Matplotlib, Seaborn)
-
     Process Automation & Reporting: Workflow optimisation & dashboard automation
 
 📊 What I Do
